@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+**Public repositories**:
+
+- [compuse](https://github.com/oawilke/compuse), a computer-use agent
+
 <!--
 **oawilke/oawilke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

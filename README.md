@@ -2,6 +2,8 @@
 
 **Public repositories**:
 
+- [transformer-impl](https://github.com/oawilke/transformer-impl)
+- [agentbox](https://github.com/oawilke/agentbox), a tool to use agents in a container with custom storage access permissions
 - [compuse](https://github.com/oawilke/compuse), a computer-use agent
 
 <!--
